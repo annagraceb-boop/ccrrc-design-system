@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CCRRC Design System — Brand Partner Guide</title>
+  <link rel="stylesheet" href="styles/primitives.css">
+  <link rel="stylesheet" href="styles/semantic.css">
+  <link rel="stylesheet" href="styles/typography.css">
+  <link rel="stylesheet" href="styles/layout.css">
+</head>
+<body>
+
+  <main>
+
+    <!-- ─── Hero ─────────────────────────────────────────────────────── -->
+    <header class="hero">
+      <p class="eyebrow type-caption">Brand Partner Guide</p>
+      <h1 class="type-h1 hero__title">CCRRC Design System</h1>
+      <p class="hero__lede type-quote">
+        CCRRC is the design system for the Coca-Cola Retailing Research Council — a community-driven research institution whose audience is retail personnel, from C-suite executives down to store-level managers.
+      </p>
+      <p class="hero__body type-body">
+        The visual language is <strong>editorial-institutional</strong>: it reaches for the gravitas of an industry journal, not the polish of a corporate website. The emotional response should be <strong>taken-seriously and warmly confident</strong> — the kind of organization a retail VP would forward to their team without hedging.
+      </p>
+    </header>
+
+    <!-- ─── Color ────────────────────────────────────────────────────── -->
+    <section class="section section--color" id="color">
+      <div class="section-intro">
+        <h2 class="type-h2 section__title">Color</h2>
+        <p class="section__body type-body">
+          The system's most distinctive move is its use of <strong>architecturally bold color</strong>. Rather than treating color as accent — a blue button on a white page — CCRRC commits to saturated color <em>blocks</em> that claim entire sections as their own. The cream/off-white ground lets those blocks assert themselves without competition.
+        </p>
+        <p class="section__hint type-caption">Click any hex to copy. Themes show approved text-on-background pairings.</p>
+      </div>
+
+      <!-- Themes: the showcase. Approved bg + text pairings. -->
+      <div class="color-subsection">
+        <p class="type-caption color-subsection__label">Themes · approved pairings</p>
+        <div class="theme-groups" id="theme-groups"><!-- rendered by main.js --></div>
+      </div>
+
+      <!-- Primitive palette: compact reference -->
+      <div class="color-subsection">
+        <p class="type-caption color-subsection__label">Primitive palette · full reference</p>
+        <div class="primitive-ramps" id="primitive-ramps"><!-- rendered by main.js --></div>
+      </div>
+    </section>
+
+    <!-- ─── Typography ───────────────────────────────────────────────── -->
+    <section class="section section--type" id="typography">
+      <div class="section-intro">
+        <h2 class="type-h2 section__title">Typography</h2>
+        <p class="section__body type-body">
+          Typography does most of the heavy lifting. A contemporary serif carries headlines, FAQ questions, and editorial moments; a neutral sans-serif handles body and utility.
+        </p>
+      </div>
+
+      <div class="type-families">
+        <div class="type-family">
+          <p class="type-caption family__label">Display serif</p>
+          <p class="type-family__name" style="font-family: var(--font-family-display); font-weight: 300;">Tiempos Headline Light</p>
+          <button class="download-btn" data-download="fonts" data-family="tiempos-headline">Download font files</button>
+        </div>
+        <div class="type-family">
+          <p class="type-caption family__label">Sub-head serif</p>
+          <p class="type-family__name" style="font-family: var(--font-family-subhead); font-weight: 400;">Tiempos Text Regular</p>
+          <button class="download-btn" data-download="fonts" data-family="tiempos-text">Download font files</button>
+        </div>
+        <div class="type-family">
+          <p class="type-caption family__label">Sans-serif</p>
+          <p class="type-family__name" style="font-family: var(--font-family-sans); font-weight: 400;">Graphik Regular</p>
+          <button class="download-btn" data-download="fonts" data-family="graphik">Download font files</button>
+        </div>
+      </div>
+
+      <div class="type-specimens">
+
+        <div class="specimen">
+          <p class="type-caption specimen__label">H1 · Display</p>
+          <p class="specimen__sample type-h1">The grocery aisle is the front line.</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">H2 · Display</p>
+          <p class="specimen__sample type-h2">Convenience stores are quietly rewriting consumer behavior.</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">H3 · Display</p>
+          <p class="specimen__sample type-h3">A new generation of shoppers expects more than products.</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">H4 · Sub-head</p>
+          <p class="specimen__sample type-h4">Findings from the 2026 council meeting</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">H5 · Sub-head</p>
+          <p class="specimen__sample type-h5">Methodology and participants</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">Quote</p>
+          <p class="specimen__sample type-quote">"You can't out-merchandise a labor shortage."</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">Big Number</p>
+          <p class="specimen__sample type-big-number">68% of trips end with an unplanned purchase</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">Callout</p>
+          <p class="specimen__sample type-callout">Read the full report on shopper insights</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">Body · Regular</p>
+          <p class="specimen__sample type-body">The CCRRC publishes long-form research approximately every two years. Each report is the product of months of discussion among sitting C-suite executives at retail companies, who convene as a council to identify the most pressing questions facing the industry.</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">Body · Bold</p>
+          <p class="specimen__sample type-body-bold">The CCRRC publishes long-form research approximately every two years.</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">Body · Italic</p>
+          <p class="specimen__sample type-body-italic">The CCRRC publishes long-form research approximately every two years.</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">Body · Link</p>
+          <p class="specimen__sample type-body-link">Read the full council report</p>
+        </div>
+        <div class="specimen">
+          <p class="type-caption specimen__label">Caption</p>
+          <p class="specimen__sample type-caption">Source: NACS CCRRC 2026 Convenience Channel Report, p. 14.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── Logos ────────────────────────────────────────────────────── -->
+    <section class="section section--logos" id="logos">
+      <div class="section-intro section-intro--inverse">
+        <h2 class="type-h2 section__title">Logos</h2>
+        <p class="section__body type-body">
+          <strong>Two lockups, one mark.</strong> The CCRRC and NACS CCRRC wordmarks identify each council individually; the shared mark works for both, and is used in tight or square contexts where the full wordmark won't fit. Both logos appear in solid black or white only — never in brand color, never with effects.
+        </p>
+      </div>
+
+      <div class="logo-grid">
+        <div class="logo-tile">
+          <div class="logo-tile__art"><img src="assets/logos/svg/ccrrc-logo-white.svg" alt="CCRRC full lockup"></div>
+          <div class="logo-tile__meta">
+            <p class="type-caption">CCRRC · full lockup</p>
+            <div class="logo-tile__downloads">
+              <a class="download-btn download-btn--ghost" href="assets/logos/svg/ccrrc-logo-black.svg" download>SVG</a>
+              <a class="download-btn download-btn--ghost" href="assets/logos/png/ccrrc-logo-black.png" download>PNG</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="logo-tile">
+          <div class="logo-tile__art"><img src="assets/logos/svg/nacs-ccrrc-logo-white.svg" alt="NACS CCRRC full lockup"></div>
+          <div class="logo-tile__meta">
+            <p class="type-caption">NACS CCRRC · full lockup</p>
+            <div class="logo-tile__downloads">
+              <a class="download-btn download-btn--ghost" href="assets/logos/svg/nacs-ccrrc-logo-black.svg" download>SVG</a>
+              <a class="download-btn download-btn--ghost" href="assets/logos/png/nacs-ccrrc-logo-black.png" download>PNG</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="logo-tile">
+          <div class="logo-tile__art logo-tile__art--mark"><img src="assets/logos/svg/ccrrc-logo-mark-white.svg" alt="CCRRC mark"></div>
+          <div class="logo-tile__meta">
+            <p class="type-caption">Shared mark · for both councils</p>
+            <div class="logo-tile__downloads">
+              <a class="download-btn download-btn--ghost" href="assets/logos/svg/ccrrc-logo-mark-black.svg" download>SVG</a>
+              <a class="download-btn download-btn--ghost" href="assets/logos/png/ccrrc-logo-mark-black.png" download>PNG</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <ul class="usage-rules">
+        <li>
+          <p class="type-caption rule__label">Mark vs lockup</p>
+          <p class="type-body">Favicons, social avatars, and tight square contexts → shared mark. Everywhere else → full council lockup.</p>
+        </li>
+        <li>
+          <p class="type-caption rule__label">Minimum size</p>
+          <p class="type-body">Full lockup: 32px tall. Mark: 24px tall.</p>
+        </li>
+        <li>
+          <p class="type-caption rule__label">Clear space</p>
+          <p class="type-body">Maintain 1× the mark's height of clear space on all sides.</p>
+        </li>
+        <li>
+          <p class="type-caption rule__label">Color</p>
+          <p class="type-body">Black on light backgrounds. White on dark backgrounds. Never in brand color. Never with effects, gradients, or shadows.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ─── Image Style ──────────────────────────────────────────────── -->
+    <section class="section section--imagery" id="imagery">
+      <div class="section-intro">
+        <h2 class="type-h2 section__title">Image Style</h2>
+        <p class="section__body type-body">
+          CCRRC pairs bold color with a <strong>deliberately mixed image language</strong>: editorial photography — full-bleed retail interiors, B&amp;W portraits — alongside flat geometric illustration of bottles, fruit, layered silhouettes. The photography grounds the research in real stores; the illustration keeps the system from feeling stuffy.
+        </p>
+      </div>
+
+      <!-- Imagery placeholder grid — replace with actual files after curation -->
+      <div class="imagery-grid">
+        <div class="imagery-tile imagery-tile--photo">Photography sample</div>
+        <div class="imagery-tile imagery-tile--photo">Photography sample</div>
+        <div class="imagery-tile imagery-tile--illustration">Illustration sample</div>
+        <div class="imagery-tile imagery-tile--illustration">Illustration sample</div>
+      </div>
+
+      <div class="portrait-note">
+        <h3 class="type-h5 callout__title">A note on council member portraits.</h3>
+        <p class="type-body">
+          Headshots of council members are the only images in the system rendered in black and white. The choice is partly aesthetic — it reads clean and editorial — but mostly practical: executive headshots arrive with wildly inconsistent color grading, and forcing them to grayscale is the only way to make a grid of portraits hold together as a single brand. When placing council member photos in marketing materials, convert them to black and white.
+        </p>
+      </div>
+
+      <div class="avoid-callout">
+        <h3 class="type-h5 callout__title">Avoid</h3>
+        <p class="type-body">
+          Gradients. Decorative shadows. Aspirational lifestyle imagery. Rounded SaaS chrome. Any visual move that makes the work read as marketing rather than research.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="page-footer">
+    <p class="type-caption">CCRRC Design System Guide · prepared by IfThen for Jackson Spalding · 2026</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>Hex copied</div>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

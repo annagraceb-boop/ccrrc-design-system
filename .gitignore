@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (in case tooling is added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output (none currently, but reserve)
+dist/
+build/
+
+# Box sync artifacts (in case anyone clones this back into a Box folder)
+*.boxnote
+.boxnotes/

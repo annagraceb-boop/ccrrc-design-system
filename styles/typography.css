@@ -1,0 +1,175 @@
+/* CCRRC Typography
+ * Source: Figma desktop typography mock + Mobile/Tablet/Desktop breakpoint tokens.
+ *
+ * 3 font families:
+ *   - Tiempos Headline (display serif)  -> H1, H2, H3
+ *   - Tiempos Text     (sub-head serif) -> H4, H5, Quote, Big Number, Callout
+ *   - Graphik          (sans-serif)     -> body, caption, UI
+ *
+ * Responsive sizing: clamp() bridges Mobile (390px viewport) -> Desktop (1440px).
+ * Body and caption stay fixed across breakpoints per the breakpoint tokens.
+ */
+
+@font-face {
+  font-family: "Tiempos Headline";
+  src: url("../assets/fonts/Tiempos Headline/TiemposHeadline-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tiempos Text";
+  src: url("../assets/fonts/Tiempos Text/TiemposText-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("../assets/fonts/Graphik/Graphik-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("../assets/fonts/Graphik/Graphik-RegularItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("../assets/fonts/Graphik/Graphik-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("../assets/fonts/Graphik/Graphik-Semibold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Graphik";
+  src: url("../assets/fonts/Graphik/Graphik-SemiboldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --font-family-display: "Tiempos Headline", Georgia, serif;
+  --font-family-subhead: "Tiempos Text", Georgia, serif;
+  --font-family-sans: "Graphik", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* ── Display headings (Tiempos Headline Light) ─────────────────────────── */
+
+.type-h1 {
+  font-family: var(--font-family-display);
+  font-weight: 300;
+  font-size: clamp(36px, calc(2vw + 28.2px), 57px);
+  line-height: 1.15;
+}
+
+.type-h2 {
+  font-family: var(--font-family-display);
+  font-weight: 300;
+  font-size: clamp(32px, calc(1.71vw + 25.31px), 50px);
+  line-height: 1.15;
+}
+
+.type-h3 {
+  font-family: var(--font-family-display);
+  font-weight: 300;
+  font-size: clamp(28px, calc(1.62vw + 21.69px), 45px);
+  line-height: 1.15;
+}
+
+/* ── Sub-headings (Tiempos Text Regular) ───────────────────────────────── */
+
+.type-h4 {
+  font-family: var(--font-family-subhead);
+  font-weight: 400;
+  font-size: clamp(26px, calc(1.14vw + 21.54px), 38px);
+  line-height: 1.15;
+}
+
+.type-h5 {
+  font-family: var(--font-family-subhead);
+  font-weight: 400;
+  font-size: clamp(24px, calc(0.76vw + 21.03px), 32px);
+  line-height: 1.15;
+}
+
+/* ── Body (Graphik, fixed 16px) ────────────────────────────────────────── */
+
+.type-body {
+  font-family: var(--font-family-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.type-body-bold {
+  font-family: var(--font-family-sans);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.type-body-italic {
+  font-family: var(--font-family-sans);
+  font-weight: 400;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.type-body-link {
+  font-family: var(--font-family-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+/* ── Specialty (Tiempos Text + Graphik) ────────────────────────────────── */
+
+.type-quote {
+  font-family: var(--font-family-subhead);
+  font-weight: 400;
+  font-size: clamp(28px, calc(0.76vw + 25.03px), 36px);
+  line-height: 1.15;
+}
+
+.type-big-number {
+  font-family: var(--font-family-subhead);
+  font-weight: 400;
+  font-size: clamp(24px, calc(1.33vw + 18.8px), 38px);
+  line-height: 1.2;
+}
+
+.type-callout {
+  font-family: var(--font-family-subhead);
+  font-weight: 400;
+  font-size: clamp(22px, calc(0.95vw + 18.29px), 32px);
+  line-height: 1.2;
+}
+
+.type-caption {
+  font-family: var(--font-family-sans);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+}

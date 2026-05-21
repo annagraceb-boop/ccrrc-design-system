@@ -1,0 +1,664 @@
+{
+  "width": {
+    "page": {
+      "$type": "number",
+      "$value": 1440,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1:15",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "12-col": {
+      "$type": "number",
+      "$value": 1344,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:18",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "10-col": {
+      "$type": "number",
+      "$value": 1116,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:19",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "9-col": {
+      "$type": "number",
+      "$value": 1002,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2023:120",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "8-col": {
+      "$type": "number",
+      "$value": 888,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:20",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "7-col": {
+      "$type": "number",
+      "$value": 774,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2808:4567",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "6-col": {
+      "$type": "number",
+      "$value": 660,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:21",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "5-col": {
+      "$type": "number",
+      "$value": 546,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2808:4570",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "4-col": {
+      "$type": "number",
+      "$value": 432,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:22",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "3-col": {
+      "$type": "number",
+      "$value": 318,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:23",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "2-col": {
+      "$type": "number",
+      "$value": 204,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:24",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    },
+    "1-col": {
+      "$type": "number",
+      "$value": 90,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:25",
+        "com.figma.scopes": [
+          "WIDTH_HEIGHT"
+        ]
+      }
+    }
+  },
+  "horiz-spc": {
+    "pg-margin": {
+      "$type": "number",
+      "$value": 48,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1:16",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:161d7d8bc6310d8c6e4c5d61b9b6041b2588e3a3/-1:-1",
+          "targetVariableName": "number/48",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "pg-gutter": {
+      "$type": "number",
+      "$value": 24,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:27",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:0b6ac0ac371bcd1260a4ddc153b53adc35bd9841/-1:-1",
+          "targetVariableName": "number/24",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "wrap-gutter-value": {
+      "$type": "number",
+      "$value": 24,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2152:1724",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:0b6ac0ac371bcd1260a4ddc153b53adc35bd9841/-1:-1",
+          "targetVariableName": "number/24",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    }
+  },
+  "vert-spc": {
+    "zero": {
+      "$type": "number",
+      "$value": 0,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2152:1723",
+        "com.figma.scopes": [
+          "GAP"
+        ]
+      }
+    },
+    "xxs": {
+      "$type": "number",
+      "$value": 12,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6823:2804",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:98164a5b4cb811a2069768e15c78f1c39efca05b/-1:-1",
+          "targetVariableName": "number/12",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "xs": {
+      "$type": "number",
+      "$value": 24,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2218:79",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:0b6ac0ac371bcd1260a4ddc153b53adc35bd9841/-1:-1",
+          "targetVariableName": "number/24",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "sm": {
+      "$type": "number",
+      "$value": 32,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:1:17",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:5f5c048c4bc04829d5d12494b59a9af4004dd756/-1:-1",
+          "targetVariableName": "number/32",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "md": {
+      "$type": "number",
+      "$value": 64,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:28",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:0c7a352b27c728da8b364969b07f3ef81f554f18/-1:-1",
+          "targetVariableName": "number/64",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "lg": {
+      "$type": "number",
+      "$value": 96,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2:29",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:9d97fce1d4e9901e0a80acc35c3a3a468f1beb35/-1:-1",
+          "targetVariableName": "number/96",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "text-gap": {
+      "$type": "number",
+      "$value": 8,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2155:1206",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:c5e74acf7fca49e3f549e321224a59f78749cd93/-1:-1",
+          "targetVariableName": "number/8",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "lg-heading-serif": {
+        "$type": "string",
+        "$value": "Tiempos Headline",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2315:14",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "md-heading-serif": {
+        "$type": "string",
+        "$value": "Tiempos Text",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2801:4777",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      },
+      "global-sans-serif": {
+        "$type": "string",
+        "$value": "Graphik",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2315:15",
+          "com.figma.scopes": [
+            "FONT_FAMILY"
+          ],
+          "com.figma.type": "string"
+        }
+      }
+    },
+    "size": {
+      "h1": {
+        "$type": "number",
+        "$value": 57,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2434:3069",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "h2": {
+        "$type": "number",
+        "$value": 50,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2434:3071",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "h3": {
+        "$type": "number",
+        "$value": 45,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2434:3072",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "h4": {
+        "$type": "number",
+        "$value": 38,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2801:6108",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "h5": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2801:6109",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "quote": {
+        "$type": "number",
+        "$value": 36,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2434:3465",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "button": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2434:3546",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "card-hd-xl": {
+        "$type": "number",
+        "$value": 45,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2953:17081",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "card-hd-lg": {
+        "$type": "number",
+        "$value": 36,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2434:3752",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "card-hd-md": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2434:3627",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "card-hd-sm": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2801:7201",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "mini-headline": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6435:13103",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "body-report": {
+        "$type": "number",
+        "$value": 20,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2802:1778",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "body": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2434:3757",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "caption": {
+        "$type": "number",
+        "$value": 14,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2434:3850",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "nav-link": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2403:1093",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "footer-link": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2403:1095",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "sticky-nav-link": {
+        "$type": "number",
+        "$value": 14,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4587:1162",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "big-number": {
+        "$type": "number",
+        "$value": 38,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4754:9227",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "callout": {
+        "$type": "number",
+        "$value": 32,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:4754:9619",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      },
+      "search-bar": {
+        "$type": "number",
+        "$value": 24,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6015:3513",
+          "com.figma.scopes": [
+            "FONT_SIZE"
+          ]
+        }
+      }
+    },
+    "para-spacing": {
+      "body-report": {
+        "$type": "number",
+        "$value": 20,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2833:9410",
+          "com.figma.scopes": [
+            "PARAGRAPH_SPACING"
+          ]
+        }
+      },
+      "body": {
+        "$type": "number",
+        "$value": 16,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2833:9411",
+          "com.figma.scopes": [
+            "PARAGRAPH_SPACING"
+          ]
+        }
+      },
+      "caption": {
+        "$type": "number",
+        "$value": 14,
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2833:9412",
+          "com.figma.scopes": [
+            "PARAGRAPH_SPACING"
+          ]
+        }
+      }
+    }
+  },
+  "html-report": {
+    "h2-top-padding": {
+      "$type": "number",
+      "$value": 72,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2212:2440",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:14cffc78746271ffc4bd1af046f184743d3def27/-1:-1",
+          "targetVariableName": "number/72",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "h3-top-padding": {
+      "$type": "number",
+      "$value": 56,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2212:2441",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:542d7dd4b0d7171da5d69525fcdcdfb420566664/-1:-1",
+          "targetVariableName": "number/56",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "h4-top-padding": {
+      "$type": "number",
+      "$value": 48,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2212:2442",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:161d7d8bc6310d8c6e4c5d61b9b6041b2588e3a3/-1:-1",
+          "targetVariableName": "number/48",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "h5-top-padding": {
+      "$type": "number",
+      "$value": 40,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2218:1366",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:6440a3e759f2a3ded2a016ed0c6eb4fdba70064f/-1:-1",
+          "targetVariableName": "number/40",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "mini-header-top-padding": {
+      "$type": "number",
+      "$value": 40,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:6128:3972",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:6440a3e759f2a3ded2a016ed0c6eb4fdba70064f/-1:-1",
+          "targetVariableName": "number/40",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    },
+    "all-headings-bottom-padding": {
+      "$type": "number",
+      "$value": 12,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2218:78",
+        "com.figma.scopes": [
+          "GAP"
+        ],
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:98164a5b4cb811a2069768e15c78f1c39efca05b/-1:-1",
+          "targetVariableName": "number/12",
+          "targetVariableSetId": "VariableCollectionId:576917114d16793f7c5bd5299e99b313b3d1407c/-1:-1",
+          "targetVariableSetName": "01 Primitives"
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Desktop"
+  }
+}

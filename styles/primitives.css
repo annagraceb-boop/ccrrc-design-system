@@ -1,0 +1,96 @@
+/* CCRRC Primitive Color Tokens
+ * Source: design-system/context/01Primitives.tokens.json
+ * Naming: --color-{ramp}-{step}, where step runs 000 (lightest tint) -> 600 (darkest shade).
+ * "accessibility" variants are AA-contrast-tuned alternatives of the same hue.
+ */
+
+:root {
+  /* Grey */
+  --color-grey-000: #EDEDED;
+  --color-grey-050: #DCDCDC;
+  --color-grey-100: #BEBEBE;
+  --color-grey-200: #A4A6A8;
+  --color-grey-300: #818387;
+  --color-grey-400: #545757;
+  --color-grey-500: #141416;
+  --color-grey-600: #000000;
+  --color-grey-white: #FFFFFF;
+  --color-grey-accessibility: #727575;
+
+  /* Pink */
+  --color-pink-000: #FBF0F1;
+  --color-pink-050: #F7E0E3;
+  --color-pink-100: #F9BFC6;
+  --color-pink-200: #F598AA;
+  --color-pink-300: #E6708C;
+  --color-pink-400: #EF3F6B;
+  --color-pink-500: #A73A56;
+  --color-pink-600: #6D2635;
+
+  /* Blue */
+  --color-blue-000: #E8EBF8;
+  --color-blue-050: #D2D7F1;
+  --color-blue-100: #BBC3EB;
+  --color-blue-200: #A2AFE9;
+  --color-blue-300: #717ACF;
+  --color-blue-400: #3647EB;
+  --color-blue-500: #2936B0;
+  --color-blue-600: #1B2475;
+  --color-blue-accessibility: #4F5FEE;
+
+  /* Orange */
+  --color-orange-000: #FAF0E9;
+  --color-orange-050: #F6E6DA;
+  --color-orange-100: #FFC688;
+  --color-orange-200: #FFB575;
+  --color-orange-300: #FF9955;
+  --color-orange-400: #FF883E;
+  --color-orange-500: #B25C2E;
+  --color-orange-600: #783D21;
+
+  /* Olive */
+  --color-olive-000: #F1EFEA;
+  --color-olive-050: #C7C0AA;
+  --color-olive-100: #AFA189;
+  --color-olive-200: #A29681;
+  --color-olive-300: #968C79;
+  --color-olive-400: #7A7354;
+  --color-olive-500: #524D38;
+  --color-olive-600: #29261C;
+  --color-olive-bg: #F6F4F1;     /* off-ramp olive tint used as global secondary bg */
+
+  /* Green */
+  --color-green-000: #E8F8ED;
+  --color-green-050: #93E6B4;
+  --color-green-100: #70E0A3;
+  --color-green-200: #50D691;
+  --color-green-300: #00A95C;
+  --color-green-400: #19975D;
+  --color-green-500: #397E58;
+  --color-green-600: #004F2E;
+  --color-green-accessibility: #008347;
+
+  /* Red */
+  --color-red-000: #FCEEF2;
+  --color-red-050: #FFB8CA;
+  --color-red-100: #FF8DA3;
+  --color-red-200: #FC6E83;
+  --color-red-300: #F15006;
+  --color-red-400: #D2515E;
+  --color-red-500: #A6261C;
+  --color-red-600: #701A12;
+
+  /* Yellow */
+  --color-yellow-000: #FFFCEC;
+  --color-yellow-050: #FEFAD8;
+  --color-yellow-100: #FDF5B3;
+  --color-yellow-200: #FCF08F;
+  --color-yellow-300: #FCEC77;
+  --color-yellow-400: #FFE52B;
+  --color-yellow-500: #B49F29;
+  --color-yellow-600: #645A00;
+
+  /* Accessibility-tuned alternates */
+  --color-accessibility-red: #D83C00;
+  --color-accessibility-orange: #DF6547;
+}

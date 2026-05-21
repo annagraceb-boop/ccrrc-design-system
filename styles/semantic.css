@@ -1,0 +1,31 @@
+/* CCRRC Semantic Color Tokens
+ * Source: Figma "light themes", "dark themes", and "topic and channel specific themes" mocks.
+ * Naming matches the Figma variable paths (color/bg/global/*, color/bg/theme/*, color/text/*).
+ *
+ * Pairing rules captured from the mocks:
+ *   - Every light + topic/channel theme bg pairs with --color-text-heading-primary (#000000).
+ *   - Every dark theme bg pairs with --color-text-heading-inverse (#FFFFFF).
+ *   - The dark "bg-primary" frame in Figma is mode-aware on the same token; here it's split
+ *     out as --color-bg-global-inverse so there's no implicit light/dark mode system.
+ */
+
+:root {
+  /* Text */
+  --color-text-heading-primary: var(--color-grey-600);     /* #000000 */
+  --color-text-heading-inverse: var(--color-grey-white);   /* #FFFFFF */
+
+  /* Global backgrounds */
+  --color-bg-global-primary: var(--color-grey-white);      /* #FFFFFF */
+  --color-bg-global-secondary: var(--color-olive-bg);      /* #F6F4F1 */
+  --color-bg-global-inverse: var(--color-grey-600);        /* #000000 — formerly dark mode of bg-primary */
+
+  /* Topic themes (paired with --color-text-heading-primary) */
+  --color-bg-theme-people-culture: var(--color-yellow-100);     /* #FDF5B3 */
+  --color-bg-theme-shopper-insights: var(--color-orange-000);   /* #FAF0E9 */
+  --color-bg-theme-technology: var(--color-blue-000);           /* #E8EBF8 */
+  --color-bg-theme-sustainability: var(--color-green-000);      /* #E8F8ED */
+
+  /* Channel themes (paired with --color-text-heading-primary) */
+  --color-bg-theme-large-stores: var(--color-blue-000);         /* #E8EBF8 — shares hex w/ technology */
+  --color-bg-theme-convenience-stores: var(--color-red-000);    /* #FCEEF2 */
+}
